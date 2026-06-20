@@ -39,6 +39,7 @@ const Forms = () => {
           <input type="checkbox"required/>
           <label>I agree terms and conditions</label>
           <label>I agree terms and conditions</label>
+          <h5>please tick</h5>
         </div>
         
         <button type="submit" className="submitbtn">Register</button>
